@@ -57,3 +57,23 @@ Padrões arquiteturais e estruturas organizacionais para aplicações front-end 
   - Barrel exports para APIs limpas entre features
 
 </details>
+
+
+<details>
+  <summary>Component-Based Architecture</summary>
+  <br />
+  
+- **Conceito**
+   Arquitetura baseada em componentes reutilizáveis e composáveis, promovendo modularidade, reusabilidade e encapsulamento de funcionalidades.
+
+- **Aplicação Escalável**
+  Em design systems e aplicações multi-produto, arquitetura baseada em componentes permite consistência visual, reutilização entre projetos e manutenção centralizada.
+
+- **Exemplos Práticos**
+  - Design system com componentes atômicos
+  - Composição de componentes complexos a partir de simples
+  - Props interfaces bem definidas
+  - Storybook para documentação e testes visuais
+
+</details>
+
