@@ -113,3 +113,21 @@ Padrões arquiteturais e estruturas organizacionais para aplicações front-end 
 
 </details>
 
+<details>
+  <summary>Hexagonal Architecture (Ports and Adapters)</summary>
+  <br />
+  
+- **Conceito**
+   Arquitetura que isola o core da aplicação de dependências externas através de ports (interfaces) e adapters (implementações), garantindo testabilidade.
+  
+- **Aplicação Escalável**
+  Em aplicações que integram múltiplos serviços externos, arquitetura hexagonal permite fácil substituição de dependências e testes isolados do core business.
+  
+- **Exemplos Práticos**
+  - Ports como interfaces para serviços externos
+  - Adapters para APIs, databases e third-party services
+  - Core domain isolado de frameworks
+  - Dependency injection para flexibilidade
+    
+</details>
+
