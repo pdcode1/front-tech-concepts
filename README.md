@@ -131,3 +131,20 @@ Padrões arquiteturais e estruturas organizacionais para aplicações front-end 
     
 </details>
 
+<details>
+  <summary>JAMstack Architecture</summary>
+  <br />
+  
+- **Conceito**
+   Arquitetura moderna baseada em JavaScript, APIs e Markup pré-renderizado, focando em performance, segurança e escalabilidade através de CDNs.
+  
+- **Aplicação Escalável**
+  Em aplicações de alta performance e escala global, JAMstack oferece loading rápido, segurança aprimorada e custos reduzidos através de static generation e CDN distribution.
+  
+- **Exemplos Práticos**
+  - Static Site Generation com Next.js/Gatsby
+  - Headless CMS integration
+  - Serverless functions para APIs dinâmicas
+  - CDN deployment para distribuição global
+    
+</details>
