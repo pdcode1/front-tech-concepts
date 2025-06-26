@@ -77,3 +77,21 @@ Padrões arquiteturais e estruturas organizacionais para aplicações front-end 
 
 </details>
 
+<details>
+  <summary>Layered Architecture (Arquitetura em Camdas)</summary>
+  <br />
+  
+- **Conceito**
+   Organização em camadas horizontais (Presentation, Business, Data) com dependências unidirecionais, separando responsabilidades por nível de abstração.
+
+- **Aplicação Escalável**
+  Em aplicações enterprise, arquitetura em camadas facilita manutenção, permite substituição de implementações e garante separação clara de responsabilidades.
+
+- **Exemplos Práticos**
+  - Camada de apresentação (UI Components)
+  - Camada de negócio (Business Logic, Use Cases)
+  - Camada de dados (API clients, Local Storage)
+  - Camada de infraestrutura (HTTP, Cache, Analytics)
+
+</details>
+
