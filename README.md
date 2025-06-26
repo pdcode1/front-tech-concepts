@@ -39,3 +39,21 @@ Padrões arquiteturais e estruturas organizacionais para aplicações front-end 
   - Separação clara entre lógica e apresentação
 
 </details>
+
+<details>
+  <summary>Feature-Driven Structure (FDS)</summary>
+  <br />
+  
+- **Conceito**
+   Organização do código por funcionalidades ao invés de tipos de arquivo, agrupando todos os recursos relacionados a uma feature em um módulo coeso.
+
+- **Aplicação Escalável**
+  Em times grandes e aplicações com muitas features, FDS permite desenvolvimento paralelo, ownership claro de código e facilita manutenção de funcionalidades específicas.
+
+- **Exemplos Práticos**
+  - Estrutura de pastas por feature (user/, clients/, licenses/)
+  - Componentes, hooks e utils agrupados por contexto
+  - Testes co-localizados com o código da feature
+  - Barrel exports para APIs limpas entre features
+
+</details>
