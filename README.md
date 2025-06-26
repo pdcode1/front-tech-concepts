@@ -95,3 +95,21 @@ Padrões arquiteturais e estruturas organizacionais para aplicações front-end 
 
 </details>
 
+<details>
+  <summary>Event-Driven Architecture</summary>
+  <br />
+  
+- **Conceito**
+   Arquitetura baseada em eventos onde componentes se comunicam através de eventos assíncronos, promovendo baixo acoplamento e alta coesão.
+
+- **Aplicação Escalável**
+  Em aplicações reativas e sistemas distribuídos, arquitetura orientada a eventos permite comunicação flexível, extensibilidade e integração com sistemas externos.
+  
+- **Exemplos Práticos**
+  - Event bus para comunicação entre componentes
+  - Custom hooks para subscription de eventos
+  - WebSocket integration para eventos real-time (notificações, alertas, ações)
+  - Analytics tracking através de eventos
+
+</details>
+
